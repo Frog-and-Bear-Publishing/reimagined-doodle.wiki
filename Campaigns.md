@@ -1,7 +1,7 @@
 Here is a list of campaigns:
 
 * [Behind the Fallen Log](#behind-the-fallen-log)
-* Boob Seance
+* [Boob Seance](#boob-seance)
 *
 
 # Behind the Fallen Log
@@ -20,3 +20,9 @@ Player: Treefrog
 | 3: Groundhog Day | November 24, 2026 | Row 2 Col 3 | [Unedited](https://www.youtube.com/live/5gidJtRkLKE?t=4174s) |
 
 
+Live Streams
+
+# Boob Seance
+## Summary
+## One Shot
+## Characters & Players
